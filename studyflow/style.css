@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --primary: #2563eb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #f8fafc;
+}
+
+.sidebar-link {
+    transition: all 0.2s;
+}
+
+.sidebar-link:hover {
+    background-color: #f1f5f9;
+}
+
+.nav-active {
+    background-color: #2563eb !important;
+    color: white !important;
+    border-radius: 8px;
+}
+
+.task-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.task-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.calendar-day {
+    height: 110px;
+    transition: all 0.2s;
+}
+
+.calendar-day:hover {
+    background-color: #f1f5f9;
+}
+
+.calendar-day.today {
+    background-color: #dbeafe;
+    font-weight: 600;
+    border: 2px solid #2563eb;
+}
